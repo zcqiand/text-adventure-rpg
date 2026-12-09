@@ -1,5 +1,7 @@
 # 文字冒险 RPG 游戏
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 单进程、零外部依赖的命令行文字冒险 RPG + 可选 Web/API 层，配套《Harness 工程：围绕 Claude Code 构建可靠系统》卷一·卷二。
 
 ## 快速开始
