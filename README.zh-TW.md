@@ -1,6 +1,6 @@
 # 文字冒險 RPG 遊戲
 
-[简体中文](README.md) | 繁體中文 | [English](README.en.md) | [日本語](README.ja.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md)
 
 單行程、零外部依賴的指令列文字冒險 RPG + 可選 Web/API 層，配套《Harness 工程：圍繞 Claude Code 構建可靠系統》卷一·卷二。
 

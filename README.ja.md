@@ -1,6 +1,6 @@
 # テキストアドベンチャー RPG ゲーム
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | 日本語
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語
 
 シングルプロセス・外部依存ゼロのコマンドライン テキストアドベンチャー RPG＋オプションの Web/API 層。『Harnessエンジニアリング：Claude Codeを中心に築く信頼できるシステム』第1巻・第2巻の付属リポジトリです。
 
